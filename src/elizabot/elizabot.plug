@@ -2,8 +2,11 @@
 Name = ElizaBot
 Module = elizaBot
 
-[Python]
-Version = 2+
-
 [Documentation]
 Description = El Cheapo shrink for you
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
